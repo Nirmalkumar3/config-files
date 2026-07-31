@@ -1,0 +1,10 @@
+build:
+ version: 3.0
+cards:
+ message: "Welcome to yes bank cards local ENV"
+ contactDetails:
+  name: "Nirmalkumar - developer"
+  email: "snirmajjw@gmail.com"
+ onCallSupport:
+  -(45678) 6789
+  -(78999) 8979

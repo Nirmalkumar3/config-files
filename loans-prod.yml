@@ -1,0 +1,10 @@
+build:
+ version: 1.0
+accounts:
+ message: "Welcome to yes bank loans PROD ENV"
+ contactDetails:
+  name: "Mahesh - Product owner"
+  email: "mahesh@gmail.com"
+ onCallSupport:
+  - "(45678) 6789"
+  - "(78999) 8979"
