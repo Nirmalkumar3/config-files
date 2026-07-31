@@ -4,7 +4,7 @@ accounts:
  message: "Welcome to yes bank PROD ENV"
  contactDetails:
   name: "Mahesh - Product owner"
-  email: "mahesh@gmail.com"
+  email: "{cipher}4f7ce75aafbd8b46e7b67f4fae207abb1430f534e7a29a6f19999be78d53c623b109da12f03b077c8044eb479bbaafa3"
  onCallSupport:
   - "(45678) 6789"
   - "(78999) 8979"
